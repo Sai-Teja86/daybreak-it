@@ -184,3 +184,7 @@ section,#top{scroll-margin-top:68px}
 .srow li{padding:6px 0 6px 28px;position:relative;color:var(--muted)}
 .srow li::before{content:"";position:absolute;left:0;top:14px;width:14px;height:8px;border-left:2px solid var(--orange);border-bottom:2px solid var(--orange);transform:rotate(-45deg)}
 @media(max-width:640px){.srow{padding:20px 0}.phero .wrap{padding-top:40px;padding-bottom:40px}}
+
+/* feathered edges for wide images */
+.strip,.ban{-webkit-mask-image:linear-gradient(to right,transparent,#000 18%,#000 82%,transparent),linear-gradient(to bottom,transparent,#000 22%,#000 78%,transparent);mask-image:linear-gradient(to right,transparent,#000 18%,#000 82%,transparent),linear-gradient(to bottom,transparent,#000 22%,#000 78%,transparent);-webkit-mask-composite:source-in;mask-composite:intersect;mix-blend-mode:lighten}
+.strip{max-width:760px}
