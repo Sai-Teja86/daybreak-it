@@ -9,7 +9,7 @@ document.querySelectorAll('.num').forEach(el=>co.observe(el));
 const slides=[...document.querySelectorAll('.slide')],tabs=[...document.querySelectorAll('.tabs button')];
 function show(i){slides.forEach((s,j)=>s.style.display=j===i%slides.length?'block':'none');tabs.forEach((t,j)=>t.classList.toggle('on',j===i))}
 tabs.forEach((t,i)=>t.onclick=()=>show(i));show(0);
-document.querySelector('form').onsubmit=e=>{e.preventDefault();e.target.reset();alert('Thanks! We will get back to you shortly.')};
+const fm=document.querySelector('form');if(fm)fm.onsubmit=e=>{e.preventDefault();e.target.reset();alert('Thanks! We will get back to you shortly.')};
 // cursor glow + hero parallax (fine pointers, no reduced motion)
 if(matchMedia('(hover:hover) and (pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
 const g=document.createElement('div');g.className='cursor-glow';g.setAttribute('aria-hidden','true');document.body.appendChild(g);
