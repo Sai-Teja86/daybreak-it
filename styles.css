@@ -96,3 +96,17 @@ nav ul.open{display:flex}.burger{display:block}
 .cimg{margin:-10px 0 0;aspect-ratio:849/700;object-fit:cover}
 .art img,.cimg{-webkit-mask-image:radial-gradient(ellipse 68% 66% at 50% 50%,#000 48%,transparent 100%);mask-image:radial-gradient(ellipse 68% 66% at 50% 50%,#000 48%,transparent 100%);mix-blend-mode:lighten}
 .support{max-width:420px;margin:24px 0 0;aspect-ratio:auto}
+
+.cimg{-webkit-mask-image:radial-gradient(ellipse 70% 68% at 50% 50%,#000 55%,transparent 100%);mask-image:radial-gradient(ellipse 70% 68% at 50% 50%,#000 55%,transparent 100%)}
+.art{max-width:640px}
+.about{align-items:center}
+.about .cimg{max-width:520px;margin:0 auto;aspect-ratio:auto}
+.simg{aspect-ratio:auto;margin:-8px 0 8px}
+.ban,.strip{aspect-ratio:auto;margin:0 auto 24px;max-width:100%}
+.strip{max-width:620px;margin-bottom:0}
+.ban{margin-bottom:32px}
+.qin{display:flex;flex-wrap:wrap;gap:24px 36px;align-items:center}
+.qin>div{flex:1 1 320px}
+.qimg{flex:0 1 240px;width:240px;aspect-ratio:auto;margin:0}
+.quote{text-align:left}
+.ban{margin-bottom:-40px;position:relative}.ind-head{position:relative;z-index:1}
