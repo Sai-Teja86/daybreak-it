@@ -10,3 +10,13 @@ const slides=[...document.querySelectorAll('.slide')],tabs=[...document.querySel
 function show(i){slides.forEach((s,j)=>s.style.display=j===i%slides.length?'block':'none');tabs.forEach((t,j)=>t.classList.toggle('on',j===i))}
 tabs.forEach((t,i)=>t.onclick=()=>show(i));show(0);
 document.querySelector('form').onsubmit=e=>{e.preventDefault();e.target.reset();alert('Thanks! We will get back to you shortly.')};
+// cursor glow + hero parallax (fine pointers, no reduced motion)
+if(matchMedia('(hover:hover) and (pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+const g=document.createElement('div');g.className='cursor-glow';g.setAttribute('aria-hidden','true');document.body.appendChild(g);
+let tx=0,ty=0,x=0,y=0,run=false;
+const loop=()=>{x+=(tx-x)*.18;y+=(ty-y)*.18;g.style.transform=`translate3d(${x}px,${y}px,0)`;if(Math.abs(tx-x)+Math.abs(ty-y)>.5)requestAnimationFrame(loop);else run=false};
+const art=document.querySelector('.art');
+addEventListener('mousemove',e=>{tx=e.clientX;ty=e.clientY;g.classList.add('on');if(!run){run=true;requestAnimationFrame(loop)}
+if(art){const r=innerWidth/2,h=innerHeight/2;art.style.setProperty('--px',((e.clientX-r)/r*12).toFixed(1)+'px');art.style.setProperty('--py',((e.clientY-h)/h*8).toFixed(1)+'px')}},{passive:true});
+document.addEventListener('mouseleave',()=>g.classList.remove('on'));
+}
