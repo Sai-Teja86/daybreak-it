@@ -207,3 +207,4 @@ canvas.fx{position:absolute;pointer-events:none;z-index:2;mix-blend-mode:screen;
 /* images now carry real transparency: no masks or blend needed */
 .art img,.cimg,.ban,.strip{-webkit-mask-image:none!important;mask-image:none!important;mix-blend-mode:normal!important}
 canvas.fx{-webkit-mask-image:none;mask-image:none;mix-blend-mode:normal}
+.simg{margin:0 0 24px!important}.step{padding-top:20px}
