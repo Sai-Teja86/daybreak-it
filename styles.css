@@ -95,7 +95,7 @@ nav ul.open{display:flex}.burger{display:block}
 .art{filter:none;max-width:600px}
 .cimg{margin:-10px 0 0;aspect-ratio:849/700;object-fit:cover}
 .art img,.cimg{-webkit-mask-image:radial-gradient(ellipse 68% 66% at 50% 50%,#000 48%,transparent 100%);mask-image:radial-gradient(ellipse 68% 66% at 50% 50%,#000 48%,transparent 100%);mix-blend-mode:lighten}
-.support{max-width:420px;margin:24px 0 0;aspect-ratio:auto}
+.support{max-width:460px;margin:24px 0 0;aspect-ratio:auto}
 
 .cimg{-webkit-mask-image:radial-gradient(ellipse 70% 68% at 50% 50%,#000 55%,transparent 100%);mask-image:radial-gradient(ellipse 70% 68% at 50% 50%,#000 55%,transparent 100%)}
 .art{max-width:640px}
