@@ -198,3 +198,12 @@ section,#top{scroll-margin-top:68px}
 .steps>.step,.cards>.card{flex:none;min-width:0}
 @media(max-width:1000px){.steps,.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.steps,.cards{grid-template-columns:minmax(0,1fr)}}
+
+/* ---------- unified blend + live effects ---------- */
+.wrap,.card,.step,.srow,.art,.qin,.quote{position:relative}
+.art img,.cimg,.ban,.strip{animation:none!important;-webkit-mask-image:linear-gradient(to right,transparent,#000 16%,#000 84%,transparent),linear-gradient(to bottom,transparent,#000 16%,#000 84%,transparent)!important;mask-image:linear-gradient(to right,transparent,#000 16%,#000 84%,transparent),linear-gradient(to bottom,transparent,#000 16%,#000 84%,transparent)!important;-webkit-mask-composite:source-in!important;mask-composite:intersect!important;mix-blend-mode:lighten}
+canvas.fx{position:absolute;pointer-events:none;z-index:2;mix-blend-mode:screen;-webkit-mask-image:linear-gradient(to right,transparent,#000 16%,#000 84%,transparent),linear-gradient(to bottom,transparent,#000 16%,#000 84%,transparent);mask-image:linear-gradient(to right,transparent,#000 16%,#000 84%,transparent),linear-gradient(to bottom,transparent,#000 16%,#000 84%,transparent);-webkit-mask-composite:source-in;mask-composite:intersect}
+
+/* images now carry real transparency: no masks or blend needed */
+.art img,.cimg,.ban,.strip{-webkit-mask-image:none!important;mask-image:none!important;mix-blend-mode:normal!important}
+canvas.fx{-webkit-mask-image:none;mask-image:none;mix-blend-mode:normal}
