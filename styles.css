@@ -90,3 +90,8 @@ nav ul.open{display:flex}.burger{display:block}
 .card,.step,.stats{box-shadow:inset 0 1px 0 rgba(255,255,255,.07)}
 .hero{position:relative}
 .hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(115deg,rgba(255,255,255,.015) 0 1px,transparent 1px 38px);pointer-events:none}
+
+.art img,.cimg{display:block;width:100%;height:auto;-webkit-mask-image:radial-gradient(ellipse 72% 70% at 50% 50%,#000 62%,transparent 100%);mask-image:radial-gradient(ellipse 72% 70% at 50% 50%,#000 62%,transparent 100%);mix-blend-mode:screen}
+.art{filter:none;max-width:600px}
+.cimg{margin:-10px 0 0;aspect-ratio:849/700;object-fit:cover}
+.art img,.cimg{-webkit-mask-image:radial-gradient(ellipse 68% 66% at 50% 50%,#000 48%,transparent 100%);mask-image:radial-gradient(ellipse 68% 66% at 50% 50%,#000 48%,transparent 100%);mix-blend-mode:lighten}
